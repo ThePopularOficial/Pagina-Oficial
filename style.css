@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@300;400;500;600&display=swap');
+
+body {
+    background-color: #1b1f2b;
+    color: #efefef;
+    overflow-x: hidden; /* Evita que la pantalla se mueva hacia los lados en celular */
+}
+
+.text-outline {
+    -webkit-text-stroke: 1.5px #efefef;
+    color: transparent;
+}
+
+/* --- SOLUCIÓN A LA MARQUESINA (NUNCA SE VACÍA) --- */
+.marquee-container {
+    overflow: hidden;
+    white-space: nowrap;
+    width: 100%;
+    background-color: #efefef;
+    color: #1b1f2b;
+    padding: 8px 0;
+    display: flex;
+}
+.marquee-content {
+    display: inline-flex;
+    animation: marquee 20s linear infinite;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+@keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+/* Ocultar barra de scroll en los filtros de celular */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Botones de Talla Activos */
+.talla-activa {
+    background-color: #efefef;
+    color: #1b1f2b !important;
+    border-color: #efefef !important;
+    font-weight: bold;
+}

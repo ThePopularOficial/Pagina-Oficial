@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia | The Popular</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = { theme: { extend: { fontFamily: { 'title': ['"Montserrat"', 'sans-serif'], 'body': ['"Poppins"', 'sans-serif'] } } } }
+    </script>
+</head>
+<body class="font-body bg-[#1b1f2b]">
+
+    <nav class="fixed w-full z-50 top-0 bg-[#1b1f2b] border-b border-[#efefef]/10 h-20 flex items-center justify-between px-6 md:px-12">
+        <a href="index.html" class="font-title font-black text-xl tracking-widest uppercase text-[#efefef] z-50">The Popular.</a>
+        <div class="hidden md:flex space-x-8 font-title text-sm tracking-widest uppercase font-bold text-[#efefef]">
+            <a href="index.html" class="hover:text-gray-400 transition">Inicio</a>
+            <a href="catalogo.html" class="hover:text-gray-400 transition">Catálogo</a>
+            <a href="sobre-nosotros.html" class="text-white">Historia</a>
+        </div>
+        <button id="mobile-menu-btn" class="md:hidden text-[#efefef] text-2xl z-50 focus:outline-none"><i class="fas fa-bars"></i></button>
+    </nav>
+
+    <div id="mobile-menu" class="fixed inset-0 bg-[#1b1f2b] z-40 flex flex-col items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="flex flex-col space-y-8 text-center font-title font-black text-3xl tracking-widest uppercase">
+            <a href="index.html" class="hover:text-gray-400 transition text-[#efefef]">Inicio</a>
+            <a href="catalogo.html" class="hover:text-gray-400 transition text-[#efefef]">Catálogo</a>
+            <a href="sobre-nosotros.html" class="text-white">Historia</a>
+            <div class="w-12 h-1 bg-[#efefef]/20 mx-auto my-4"></div>
+            <a href="envios.html" class="hover:text-gray-400 transition text-[#efefef] text-xl">Envíos</a>
+            <a href="privacidad.html" class="hover:text-gray-400 transition text-[#efefef] text-xl">Privacidad</a>
+        </div>
+    </div>
+
+    <main class="pt-32 px-6 pb-20 max-w-4xl mx-auto text-[#efefef]">
+        <h1 class="font-title font-black text-5xl md:text-7xl uppercase tracking-tighter mb-4">Nuestra Historia.</h1>
+        <h2 class="font-body text-xl md:text-2xl text-gray-400 mb-16">De <span class="text-white italic">La Popular</span> a <span class="font-bold text-white uppercase">The Popular</span>.</h2>
+        
+        <p class="font-body text-lg leading-relaxed mb-16 border-l-4 border-[#efefef] pl-6 py-2">Heredar un nombre es una responsabilidad. Transformarlo en una visión es un desafío. Esta es la historia de cómo una librería familiar se convirtió en un referente de estilo.</p>
+
+        <div class="mb-16">
+            <p class="font-title font-black text-6xl text-gray-700 opacity-50 mb-[-20px]">01</p>
+            <h3 class="font-title font-bold text-3xl uppercase tracking-widest mb-6">El Origen</h3>
+            <p class="font-body text-gray-300 leading-relaxed mb-6">Todo comenzó como un negocio familiar: una librería y papelería conocida por todos. Un lugar de tradición, esfuerzo y servicio. Ese fue el cimiento sobre el cual crecí, aprendiendo que lo "popular" es aquello que la gente elige con el corazón.</p>
+        </div>
+
+        <div class="mb-16 text-right">
+            <p class="font-title font-black text-6xl text-gray-700 opacity-50 mb-[-20px]">02</p>
+            <h3 class="font-title font-bold text-3xl uppercase tracking-widest mb-6">La Evolución</h3>
+            <p class="font-body text-gray-300 leading-relaxed">Heredé el negocio, pero quise heredar también la ambición. Transformé "La Popular" en <strong>THE POPULAR</strong> Ya no vendemos papel, vendemos identidad. Tomé la esencia del negocio familiar y la inyecté con creatividad, moda y cultura pop.</p>
+        </div>
+
+        <div class="mb-20">
+            <p class="font-title font-black text-6xl text-gray-700 opacity-50 mb-[-20px]">03</p>
+            <h3 class="font-title font-bold text-3xl uppercase tracking-widest mb-6">Guatemala Sin Límites</h3>
+            <p class="font-body text-gray-300 leading-relaxed mb-8">Mi meta es clara: <strong>Poner a mi país en alto</strong>.Me apasiona crear diseños que otros no se atreven, porque creo firmemente que los límites nos los ponemos nosotros mismos. Aquí, la creatividad fluye libre, mezclando lo global con el talento local. </p>
+        </div>
+
+        <div class="text-center mt-24 py-12 border-t border-b border-[#efefef]/10">
+            <p class="font-title font-bold text-2xl md:text-3xl mb-6 uppercase tracking-widest text-[#efefef] leading-snug">"No importa si es una hoja de papel o una camiseta estampada, lo importante es la pasión con la que entregas tu trabajo al mundo."</p>
+            <p class="font-body text-gray-400 tracking-widest uppercase text-sm">Ricardo Cristóbal | CEO</p>
+        </div>
+    </main>
+
+    <footer class="bg-[#12151d] text-[#efefef] py-16 mt-10 border-t border-[#efefef]/10">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10">
+            <div class="md:col-span-2">
+                <p class="font-title font-black text-3xl mb-4">THE POPULAR.</p>
+                <p class="opacity-70 text-sm font-body max-w-sm mb-6">Streetwear diseñado en Guatemala.</p>
+            </div>
+            <div>
+                <h4 class="font-title font-bold text-sm tracking-widest uppercase mb-4 text-gray-500">Navegación</h4>
+                <ul class="space-y-3 font-body text-sm">
+                    <li><a href="index.html" class="hover:text-white transition">Inicio</a></li>
+                    <li><a href="catalogo.html" class="hover:text-white transition">Catálogo</a></li>
+                    <li><a href="sobre-nosotros.html" class="hover:text-white transition">Nuestra Historia</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-title font-bold text-sm tracking-widest uppercase mb-4 text-gray-500">Soporte</h4>
+                <ul class="space-y-3 font-body text-sm mb-6">
+                    <li><a href="privacidad.html" class="hover:text-white transition">Política de Privacidad</a></li>
+                    <li><a href="envios.html" class="hover:text-white transition">Envíos y Entregas</a></li>
+                </ul>
+                <div class="flex space-x-4">
+                    <a href="https://www.instagram.com/thepopularoficial" class="w-10 h-10 rounded-full border border-gray-600 flex items-center justify-center hover:bg-white hover:text-[#1b1f2b] transition"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/thepopular.shop" class="w-10 h-10 rounded-full border border-gray-600 flex items-center justify-center hover:bg-white hover:text-[#1b1f2b] transition"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-gray-800 text-center text-xs opacity-50 font-body">
+            &copy; 2024 The Popular. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
